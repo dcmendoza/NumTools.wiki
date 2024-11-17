@@ -1,6 +1,4 @@
-# 📚 Custom Sidebar
 
-## Pages
 
 ### [🏠 Home](/wiki/Home)
 Get an overview of the **Numerical Methods Toolkit**, including its features, implemented methods, and navigation tips.
