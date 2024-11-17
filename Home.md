@@ -1,4 +1,4 @@
-# 🎓 Welcome to the Numerical Methods Wiki 📚
+# 🎓 Numerical Methods Wiki 📚
 
 Welcome to the **Numerical Methods Wiki**
 
