@@ -20,9 +20,8 @@
 5. [🚀 Development Journey](#development-journey)  
    - [📅 Activity Schedule](#activity-schedule)  
    - [📝 Meetings and Key Decisions](#meetings-and-key-decisions)  
-6. [📸 Screenshots and Visuals](#screenshots-and-visuals)  
-7. [✅ Conclusion](#conclusion)  
-8. [🔗 References](#references)  
+6. [🔗 Links and Resources](#-links-and-resources)   
+7. [✅ Conclusion](#conclusion) 
 
 ---
 
@@ -126,6 +125,17 @@ NumTools includes an extensive set of methods to address various numerical chall
 | 12th Sep        | Team Leads            | Project kickoff                                | Sprint 1 timeline finalized       |  
 | 26th Sep        | Dev + QA              | Incremental Search & Bisection Review          | Improved input validation         |  
 | 7th Nov         | Dev + UI/UX           | UI feedback session and visualization review   | Enhanced graphing capabilities    |  
+
+---
+
+## **🔗 Links and Resources**  
+
+Explore all the resources associated with NumTools:  
+
+- **Repository**: [NumTools GitHub Repository](https://github.com/dcmendoza/NumTools)  
+- **Wiki**: [NumTools Wiki](https://github.com/dcmendoza/NumTools/wiki)  
+- **Backlog**: [NumTools Backlog](https://github.com/users/dcmendoza/projects/10)  
+- **Deployed Platform**: _Link to deployment coming soon._  
 
 ---
 
