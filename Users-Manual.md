@@ -7,7 +7,7 @@ Welcome to the **Numerical Methods Toolkit**! This guide will help you navigate 
 ## 🌐 Accessing the Platform
 
 1. Visit our GitHub-hosted page at:
-   [Numerical Methods Toolkit Website](https://github.com/your-repo/numerical-methods-toolkit)
+   [NumTools Website](https://github.com/your-repo/numerical-methods-toolkit)
 
 2. Once you're on the webpage, you will see the navigation bar with the following options:
    - **Home**: Press the logo of our web application to return to the homepage.
