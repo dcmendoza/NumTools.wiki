@@ -18,6 +18,7 @@ Welcome to the **Numerical Methods Wiki**
 - LU Factorization
 - Jacobi Method
 - Gauss-Seidel Method
+- Cholesky Method
 
 ### Tools and Features
 - Improving Visualizations
