@@ -57,11 +57,11 @@ This page documents all the meetings held during the development of the **Numeri
 Below are some captured moments and screenshots from our meetings:
 
 1. **Kickoff Meeting (12th Sep 2024):**
-   - ![Kickoff Meeting](path/to/image1.jpg)
+![Imagen de WhatsApp 2024-11-18 a las 14 03 21_52f89efa](https://github.com/user-attachments/assets/e97535cf-3b78-47c7-86ad-87e1a1306c78)
 
 2. **Incremental Search and Bisection Review (26th Sep 2024):**
-   - ![Incremental Search Meeting](path/to/image2.jpg)
+![Imagen de WhatsApp 2024-11-18 a las 14 02 37_00725431](https://github.com/user-attachments/assets/b543a362-1e4c-40c9-bfc1-85b89af58c97)
 
 3. **UI/UX Session (7th Nov 2024):**
-   - ![UI/UX Meeting](path/to/image3.jpg)
+![Imagen de WhatsApp 2024-11-18 a las 14 03 02_6bddc976](https://github.com/user-attachments/assets/ab4fae3d-cce4-4216-ad6f-99994bf98b5a)
 
