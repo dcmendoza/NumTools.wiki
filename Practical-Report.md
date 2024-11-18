@@ -1,177 +1,140 @@
-# 📝 **Practical Report: Numerical Methods Toolkit**
+# **✨ NumTools: A Numerical Methods Toolkit ✨**  
+**Practical Report**  
+**Prepared by:**  
+- **Danna Mendoza**  
+- **Alejandro Osorno**  
+- **Juan Villa**  
 
-Welcome to the **Numerical Methods Toolkit Practical Report**. This document summarizes the objectives, development process, and results achieved during the creation of the toolkit, designed to provide a comprehensive platform for exploring and applying numerical methods.
-
----
-
-## 📌 **Objectives**
-
-The primary goals of this project were:
-- To implement a range of numerical methods for root-finding and solving systems of linear equations.
-- To design an intuitive, interactive, and visually appealing platform that enhances user understanding of computational mathematics.
-- To ensure robust input validation, error handling, and accurate results for all methods.
+📅 **Date:** November 2024  
 
 ---
 
-## 🛠 **Implemented Methods**
-
-### **Root-Finding Methods**
-- Incremental Search
-- Bisection Method
-- False Position Method (Regla Falsa)
-- Fixed Point Method
-- Newton-Raphson Method
-- Multiple Roots Method
-- Secant Method
-
-### **System of Linear Equations**
-- Gaussian Elimination
-- Gaussian Elimination with Partial Pivoting
-- LU Factorization
-- Jacobi Method
-- Gauss-Seidel Method
-
-Each method includes:
-- Mathematical explanations and formulas.
-- Interactive inputs for parameter selection.
-- Tabular and graphical outputs for results.
+## **📚 Table of Contents**  
+1. [📖 Introduction](#-introduction)  
+2. [🎨 Our Identity](#-our-identity)  
+   - [🏷️ Logo](#logo)  
+   - [💡 Name](#name)  
+   - [🎨 Color Palette](#color-palette)  
+3. [🔢 Numerical Methods Implemented](#-numerical-methods-implemented)  
+4. [⚙️ Key Features of NumTools](#key-features-of-numtools)  
+5. [🚀 Development Journey](#development-journey)  
+   - [📅 Activity Schedule](#activity-schedule)  
+   - [📝 Meetings and Key Decisions](#meetings-and-key-decisions)  
+6. [📸 Screenshots and Visuals](#screenshots-and-visuals)  
+7. [✅ Conclusion](#conclusion)  
+8. [🔗 References](#references)  
 
 ---
 
-## 📐 **Mathematical Basis**
+## **📖 Introduction**  
 
-### **Root-Finding Formula Examples**
-#### Bisection Method:
-The Bisection Method iteratively narrows the interval \([a, b]\) until the root is found within a given tolerance:
-\[
-x_{\text{mid}} = \frac{a + b}{2}
-\]
+Welcome to **NumTools**! 🎉  
+Our platform is an interactive web-based toolkit designed to solve numerical problems using a variety of methods, including:  
 
-#### Newton-Raphson Method:
-An iterative formula based on the tangent line:
-\[
-x_{n+1} = x_n - \frac{f(x_n)}{f'(x_n)}
-\]
+- **Root-Finding Algorithms**  
+- **Linear System Solvers**  
+- **Interpolation Techniques**  
 
-### **System of Equations Examples**
-#### LU Factorization:
-The matrix \(A\) is decomposed into:
-\[
-A = LU
-\]
-Where \(L\) is a lower triangular matrix, and \(U\) is an upper triangular matrix. The system \(Ax = b\) is solved in two steps:
-1. Solve \(Ly = b\) using forward substitution.
-2. Solve \(Ux = y\) using back substitution.
+✨ Whether you're a student, educator, or professional, NumTools offers reliable solutions in a user-friendly environment with a focus on **precision**, **clarity**, and **efficiency**.  
 
 ---
 
-## 🔍 **Development Process**
+## **🎨 Our Identity**  
 
-### **Phase 1: Planning**
-- Defined the scope and objectives of the project.
-- Identified the methods to be implemented and their respective requirements.
+### **🏷️ Logo**  
+The NumTools logo symbolizes **precision** and **clarity**, reflecting the analytical essence of numerical methods.  
 
-### **Phase 2: Implementation**
-- Developed each method individually, ensuring accurate calculations and results.
-- Integrated real-time graphs and tables for dynamic user interaction.
-- Designed a responsive interface using HTML, CSS, and JavaScript.
-
-### **Phase 3: Testing and Debugging**
-- Validated results for each method using test cases and manual calculations.
-- Handled edge cases, such as singular matrices and non-converging methods.
-
-### **Phase 4: Deployment**
-- Hosted the toolkit on GitHub Pages for easy accessibility.
-- Created comprehensive documentation, including a user manual and wiki.
+![LogoNumToolsNBG](https://github.com/user-attachments/assets/49314822-15ff-413c-ba74-9f59ba318b73)  
 
 ---
 
-## 📊 **Results**
-
-- Fully functional numerical methods with accurate results.
-- Interactive visualizations for better understanding.
-- Enhanced user experience through clear feedback and error messages.
-
-### Example Outputs
-#### **Bisection Method**
-- Input: \(f(x) = x^3 - x - 2\), interval \([1, 2]\), tolerance \(10^{-6}\).
-- Output:
-  - Root: \(x = 1.5213797\)
-  - Iterations: 15
-
-#### **LU Factorization**
-- Input:
-  \[
-  A = \begin{bmatrix}
-  2 & 3 & 1 \\
-  4 & 7 & 2 \\
-  6 & 18 & 5
-  \end{bmatrix}, \quad b = \begin{bmatrix}
-  5 \\
-  11 \\
-  21
-  \end{bmatrix}
-  \]
-- Output:
-  - \(L = \begin{bmatrix}
-  1 & 0 & 0 \\
-  2 & 1 & 0 \\
-  3 & 6 & 1
-  \end{bmatrix}\), \(U = \begin{bmatrix}
-  2 & 3 & 1 \\
-  0 & 1 & 0 \\
-  0 & 0 & 1
-  \end{bmatrix}\)
-  - Solution: \(x = \begin{bmatrix}
-  1 \\
-  -2 \\
-  3
-  \end{bmatrix}\)
+### **💡 Name**  
+The name **NumTools** embodies our mission to provide practical tools for solving numerical challenges. It's **simple**, **memorable**, and directly tied to our purpose.  
 
 ---
 
-## 🎨 **Key Features**
+### **🎨 Color Palette**  
+Our carefully chosen palette combines professionalism and approachability to create an engaging user experience:  
 
-- **Graphical Outputs**: Real-time updates based on user inputs.
-- **Responsive Design**: Seamlessly adapts to desktops, tablets, and mobile devices.
-- **User-Friendly Interface**: Simplified navigation and input validation.
-- **Error Handling**: Comprehensive checks for edge cases and invalid inputs.
-
----
-
-## 🛠️ **Challenges and Solutions**
-
-### **Challenge 1: Numerical Stability**
-- **Solution:** Implemented partial pivoting in Gaussian Elimination and added warnings for ill-conditioned matrices.
-
-### **Challenge 2: Performance Optimization**
-- **Solution:** Used efficient algorithms and ensured lightweight rendering of graphs and tables.
-
-### **Challenge 3: User Interaction**
-- **Solution:** Added tooltips, placeholders, and error messages to guide users.
+| **Color**              | **Hex Code**  | **Meaning**                                   | Preview                                                                 |
+|-------------------------|---------------|-----------------------------------------------|-------------------------------------------------------------------------|
+| **Dark Charcoal**       | `#2C2C2C`     | A neutral, grounding color for the interface. | ![Dark Charcoal](https://via.placeholder.com/50/2C2C2C/FFFFFF?text=+)  |
+| **Lavender White**      | `#E6E6FA`     | Soft and calming for a welcoming experience.  | ![Lavender](https://via.placeholder.com/50/E6E6FA/000000?text=+)       |
+| **Royal Purple**        | `#6A0DAD`     | Adds vibrancy, evoking creativity and focus.  | ![Royal Purple](https://via.placeholder.com/50/6A0DAD/FFFFFF?text=+)   |  
 
 ---
 
-## 📬 **Conclusion and Future Work**
+## **🔢 Numerical Methods Implemented**  
 
-### Achievements:
-- Successfully implemented a complete toolkit for numerical methods.
-- Created an interactive platform that simplifies complex mathematical computations.
+NumTools includes an extensive set of methods to address various numerical challenges:  
 
-### Future Enhancements:
-- Add support for advanced methods like QR Factorization and SVD.
-- Include 3D graphing for visualizing higher-dimensional problems.
-- Extend the platform with tutorials and problem sets.
+### **📐 Root-Finding Methods**:  
+- Incremental Search  
+- Bisection Method  
+- False Position Method (Regla Falsa)  
+- Fixed Point Method  
+- Newton-Raphson Method  
+- Multiple Roots Method  
+- Secant Method  
+
+### **🔗 Linear Systems Methods**:  
+- Gaussian Elimination  
+- Gaussian Elimination with Partial Pivoting  
+- LU Factorization  
+- Jacobi Method  
+- Gauss-Seidel Method  
+- Cholesky Method  
 
 ---
 
-### 🖼 **Screenshots**
-| **Feature**             | **Screenshot**                           |
-|--------------------------|------------------------------------------|
-| Home Page               | ![Home Page](path/to/home_screenshot.jpg) |
-| Methods Section         | ![Methods](path/to/methods_screenshot.jpg) |
-| Bisection Method Output | ![Bisection Output](path/to/bisection.jpg) |
+## **⚙️ Key Features of NumTools**  
+
+- **📊 Interactive Graphs**:  
+  - Dynamically visualize functions, roots, and convergence for iterative methods.  
+
+- **📱 User-Friendly Interface**:  
+  - Designed for all devices with clear tooltips and validation.  
+
+- **⚠️ Robust Error Handling**:  
+  - Input validation ensures accurate results and meaningful feedback.  
 
 ---
 
-Thank you for exploring the **Numerical Methods Toolkit**! Feel free to contribute, share feedback, or explore the platform further.
+## **🚀 Development Journey**  
+
+### **📅 Activity Schedule**  
+
+| **Week**       | **Dates**             | **Activities**                                   | **Status**    |  
+|-----------------|-----------------------|-------------------------------------------------|---------------|  
+| Week 1         | 12th Sep - 18th Sep   | Project setup and repository creation           | ✅ Completed  |  
+| Week 2         | 19th Sep - 25th Sep   | Implement Incremental Search method             | ✅ Completed  |  
+| Week 3         | 26th Sep - 2nd Oct    | Develop Bisection Method                        | ✅ Completed  |  
+| Week 4         | 3rd Oct - 9th Oct     | Develop False Position Method                   | ✅ Completed  |  
+| Week 5         | 10th Oct - 16th Oct   | Implement Fixed Point Method                    | ✅ Completed  |  
+| Week 6         | 17th Oct - 23rd Oct   | Implement Newton-Raphson Method                 | ✅ Completed  |  
+| Week 7         | 24th Oct - 30th Oct   | Develop Multiple Roots Method                   | ✅ Completed  |  
+| Week 8         | 31st Oct - 6th Nov    | Implement Secant Method                         | ✅ Completed  |  
+| Week 9         | 7th Nov - 13th Nov    | Develop Gaussian Elimination methods            | ✅ Completed  |  
+| Week 10        | 14th Nov - 18th Nov   | Finalize iterative methods and UI enhancements  | ✅ Completed  |  
+
+---
+
+### **📝 Meetings and Key Decisions**  
+
+| **Date**       | **Participants**      | **Agenda**                                      | **Outcome**                      |  
+|-----------------|-----------------------|-------------------------------------------------|----------------------------------|  
+| 12th Sep        | Team Leads            | Project kickoff                                | Sprint 1 timeline finalized       |  
+| 26th Sep        | Dev + QA              | Incremental Search & Bisection Review          | Improved input validation         |  
+| 7th Nov         | Dev + UI/UX           | UI feedback session and visualization review   | Enhanced graphing capabilities    |  
+
+---
+
+## **✅ Conclusion**  
+
+NumTools bridges the gap between theory and practice, offering:  
+- **Robust numerical solutions**  
+- **A seamless user experience**  
+- **Comprehensive visualization tools**  
+
+This platform is an invaluable resource for anyone tackling numerical challenges, making the process approachable and intuitive.  
+
