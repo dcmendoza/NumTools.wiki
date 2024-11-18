@@ -42,6 +42,7 @@ The **Home Page** provides a quick overview of the toolkit and its functionaliti
    - LU Factorization
    - Jacobi Method
    - Gauss-Seidel Method
+   - Cholesky Method
 
 ### Method Details
 For each method, you will find:
